@@ -69,15 +69,16 @@
     var target = parseFloat(el.getAttribute('data-count'));
     var suffix = el.getAttribute('data-suffix') || '';
     var decimals = (el.getAttribute('data-count').split('.')[1] || '').length;
-    if (decimals) el.setAttribute('data-count-decimals', decimals);
-    if (reduceMotion || noAnim) { el.textContent = target.toFixed(decimals).replace('.', '٫') + suffix; return; }
+    function fmt(v) {
+      return (decimals ? v.toFixed(decimals).replace('.', '٫') : Math.round(v).toLocaleString('ar-EG')) + suffix;
+    }
+    if (reduceMotion || noAnim) { el.textContent = fmt(target); return; }
     var start = performance.now();
     var dur = 1400;
     function tick(now) {
       var p = Math.min((now - start) / dur, 1);
       var eased = 1 - Math.pow(1 - p, 3);
-      var val = target * eased;
-      el.textContent = (decimals ? val.toFixed(decimals) : Math.round(val).toLocaleString('ar-EG')) + suffix;
+      el.textContent = fmt(target * eased);
       if (p < 1) requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
