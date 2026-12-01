@@ -7,10 +7,12 @@ A complete Arabic (RTL) school website template: six public pages, an admin dash
 
 | | |
 | --- | --- |
-| **معاينة مباشرة / Live preview** | https://volex960.github.io/vizora-school/ |
-| **ديمو تفاعلي / Interactive demo** | https://volex960.github.io/vizora-school/demo/ |
+| **معاينة مباشرة / Live preview** | https://volex960.github.io/school/ |
+| **ديمو تفاعلي / Interactive demo** | https://volex960.github.io/school/demo/ |
+| **لوحة الإدارة / Admin dashboard** | https://volex960.github.io/school/admin/ |
+| **بوابة المستخدم / User portal** | https://volex960.github.io/school/portal/ |
 | **دليل التركيب** | [`INSTALL-ar.md`](INSTALL-ar.md) |
-| **الترخيص** | [`LICENSE.md`](LICENSE.md) |
+| **الترخيص** | VIZORA Commercial License v1.0 — [`LICENSE.md`](LICENSE.md) |
 
 ## بيانات دخول الديمو
 | الدور | البريد | كلمة المرور |
@@ -66,7 +68,7 @@ HTML5 · CSS3 (متغيّرات، Grid، Flexbox) · JavaScript خالص (ES5 آ
 - لا يشمل بوابة دفع؛ زر السداد في بوابة ولي الأمر توضيحي.
 
 ## الترخيص
-الاستخدام بموجب ترخيص VIZORA التجاري — راجع [`LICENSE.md`](LICENSE.md). للباقة الكاملة (تعديل واستخدام في أعمال العملاء) تواصل معنا.
+الاستخدام بموجب **VIZORA Commercial License v1.0** (ترخيص VIZORA التجاري، الإصدار ١٫٠) — النص الكامل في [`LICENSE.md`](LICENSE.md). للباقة الكاملة (تعديل واستخدام في أعمال العملاء) تواصل معنا.
 
 ## الدعم
 واتساب: +44 7426 112003 — أو من صفحة المنتج في المتجر.
