@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بوابة ولي الأمر (ديمو) | أكاديمية النيل الدولية</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#083a2f">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/dash.css">
+</head>
+<body>
+<div class="demo-bar">نسخة تجريبية — بيانات وهمية لطالب افتراضي. <a href="../index.html">العودة لموقع المدرسة</a></div>
+
+<div class="app">
+  <aside class="side">
+    <a class="side__brand" href="../index.html">
+      <span class="side__mark">ن</span>
+      <span><b>أكاديمية النيل</b><small>بوابة ولي الأمر — ديمو</small></span>
+    </a>
+    <span class="side__label">ابني</span>
+    <a href="#home" data-view="home" class="is-active">نظرة عامة</a>
+    <a href="#grades" data-view="grades">الدرجات والتقارير</a>
+    <a href="#attendance" data-view="attendance">الحضور</a>
+    <a href="#fees" data-view="fees">المصروفات</a>
+    <span class="side__label">المدرسة</span>
+    <a href="../index.html">موقع المدرسة</a>
+    <a href="../admissions.html">التسجيل والقبول</a>
+    <div class="side__foot"><a href="../demo/index.html" data-logout>تسجيل الخروج</a></div>
+  </aside>
+  <div class="side__backdrop"></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="burger-dash" type="button" aria-label="القائمة">☰</button>
+      <h1 id="view-title">نظرة عامة</h1>
+      <div class="topbar__user" style="margin-inline-start:auto">
+        <span class="avatar" data-user-initial>م</span>
+        <span><b data-user-name>—</b><small data-user-role>—</small></span>
+      </div>
+    </header>
+
+    <div class="content" data-shell="parent" style="visibility:hidden">
+      <section data-panel="home">
+        <div class="hero-card">
+          <div>
+            <h2>يوسف أحمد — الصف الثالث الابتدائي</h2>
+            <p>الفصل ٣/ب · المعلمة المسؤولة: أ. نهى سامي · رقم الطالب #2026-118</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <span class="pill">الحضور ٩٦٪</span>
+            <span class="pill">المتوسط ٨٨٪</span>
+          </div>
+        </div>
+
+        <div class="kpis" style="margin-top:16px">
+          <div class="kpi"><div class="kpi__top"><div><small>نسبة الحضور</small><b>٩٦٪</b></div><span class="kpi__icon kpi__icon--ok">✓</span></div><span class="trend trend--up">٤ أيام غياب هذا الترم</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>المتوسط العام</small><b>٨٨٪</b></div><span class="kpi__icon">★</span></div><span class="trend trend--up">▲ ٣٪ عن الشهر الماضي</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>المستحق للمدرسة</small><b>١٧٬٠٠٠</b></div><span class="kpi__icon kpi__icon--warn">ج.م</span></div><span class="trend">الدفعة الثانية — ١ ديسمبر</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>الواجبات المتبقية</small><b>٢</b></div><span class="kpi__icon kpi__icon--gold">📚</span></div><span class="trend">علوم — عربي</span></div>
+        </div>
+
+        <div class="cols" style="margin-top:16px">
+          <div class="panel">
+            <div class="panel__head"><h3>آخر درجات</h3><p>الفصل الدراسي الأول</p><a class="btn btn--ghost btn--sm" href="#grades" data-view="grades">كل الدرجات</a></div>
+            <div class="table-scroll">
+              <table class="dt"><thead><tr><th>المادة</th><th>التقييم</th><th>من</th><th>التقدير</th></tr></thead>
+                <tbody>
+                  <tr><td>الرياضيات</td><td>١٨</td><td>٢٠</td><td><span class="badge badge--ok">ممتاز</span></td></tr>
+                  <tr><td>اللغة العربية</td><td>١٧</td><td>٢٠</td><td><span class="badge badge--ok">ممتاز</span></td></tr>
+                  <tr><td>العلوم</td><td>١٦</td><td>٢٠</td><td><span class="badge badge--ok">جيد جدًا</span></td></tr>
+                  <tr><td>اللغة الإنجليزية</td><td>١٥</td><td>٢٠</td><td><span class="badge badge--warn">جيد</span></td></tr>
+                </tbody></table>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><h3>رسائل من المدرسة</h3></div>
+            <div class="panel__body" style="padding:10px">
+              <div class="list">
+                <div class="list__item"><i>أ.ن</i><div><b>ملاحظة على الواجب</b><small>أ. نهى — الرياضيات</small></div><span class="when">اليوم</span></div>
+                <div class="list__item"><i>إ</i><div><b>إشعار سداد</b><small>الحسابات — الدفعة الثانية</small></div><span class="when">أمس</span></div>
+                <div class="list__item"><i>ر</i><div><b>رحلة ميدانية</b><small>الإدارة — متحف العلوم</small></div><span class="when">٢٨ نوفمبر</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="grades" hidden>
+        <div class="page-title"><div><h2>الدرجات والتقارير</h2><p>يوسف أحمد — الصف الثالث الابتدائي</p></div>
+          <div class="toolbar"><select aria-label="الفصل الدراسي"><option>الفصل الأول</option><option>الفصل الثاني</option></select><button class="btn btn--ghost btn--sm">تحميل التقرير PDF</button></div></div>
+        <div class="panel">
+          <div class="table-scroll">
+            <table class="dt"><thead><tr><th>المادة</th><th>اختبار ١</th><th>اختبار ٢</th><th>المشروع</th><th>المتوسط</th><th>التقدير</th></tr></thead>
+              <tbody>
+                <tr><td>الرياضيات</td><td>١٨</td><td>١٩</td><td>٢٠</td><td>٩٥٪</td><td><span class="badge badge--ok">ممتاز</span></td></tr>
+                <tr><td>اللغة العربية</td><td>١٧</td><td>١٨</td><td>١٨</td><td>٨٨٪</td><td><span class="badge badge--ok">جيد جدًا</span></td></tr>
+                <tr><td>العلوم</td><td>١٦</td><td>١٧</td><td>١٩</td><td>٨٧٪</td><td><span class="badge badge--ok">جيد جدًا</span></td></tr>
+                <tr><td>اللغة الإنجليزية</td><td>١٥</td><td>١٦</td><td>١٧</td><td>٨٠٪</td><td><span class="badge badge--warn">جيد</span></td></tr>
+                <tr><td>الدراسات الاجتماعية</td><td>١٩</td><td>١٨</td><td>١٩</td><td>٩٣٪</td><td><span class="badge badge--ok">ممتاز</span></td></tr>
+              </tbody></table>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="attendance" hidden>
+        <div class="page-title"><div><h2>الحضور</h2><p>هذا الأسبوع — ٢٩ نوفمبر إلى ٣ ديسمبر</p></div></div>
+        <div class="cols">
+          <div class="panel"><div class="panel__head"><h3>سجل الأسبوع</h3></div><div class="panel__body">
+            <div class="att"><span class="p">ح</span><span class="p">ح</span><span class="l">ت</span><span class="p">ح</span><span class="p">ح</span><span class="p">ح</span><span class="a">غ</span></div>
+            <p style="color:var(--muted);font-size:13px;margin-top:14px">الخميس ٣ ديسمبر غياب بإذن — تم إبلاغ المدرسة.</p>
+          </div></div>
+          <div class="panel"><div class="panel__head"><h3>ملخص الترم</h3></div><div class="panel__body">
+            <div class="metric"><span>أيام الحضور</span><b>٤٦</b></div><div class="progress"><i data-bar="96"></i></div>
+            <div class="metric" style="margin-top:16px"><span>غياب بإذن</span><b>٢</b></div>
+            <div class="metric" style="margin-top:16px"><span>غياب بدون إذن</span><b>٠</b></div>
+            <div class="metric" style="margin-top:16px"><span>تأخير</span><b>١</b></div>
+          </div></div>
+        </div>
+      </section>
+
+      <section data-panel="fees" hidden>
+        <div class="page-title"><div><h2>المصروفات</h2><p>العام الدراسي ٢٠٢٦ / ٢٠٢٧</p></div></div>
+        <div class="panel">
+          <div class="table-scroll">
+            <table class="dt"><thead><tr><th>الفاتورة</th><th>البيان</th><th>المبلغ</th><th>الاستحقاق</th><th>الحالة</th><th></th></tr></thead>
+              <tbody>
+                <tr><td>#INV-1041</td><td>الدفعة الثانية</td><td>١٧٬٠٠٠ ج.م</td><td>١ ديسمبر ٢٠٢٦</td><td><span class="badge badge--warn">مستحقة</span></td><td><button class="btn btn--primary btn--sm">سداد</button></td></tr>
+                <tr><td>#INV-0987</td><td>الدفعة الأولى</td><td>١٧٬٠٠٠ ج.م</td><td>١ سبتمبر ٢٠٢٦</td><td><span class="badge badge--ok">مدفوعة</span></td><td><button class="btn btn--ghost btn--sm">إيصال</button></td></tr>
+                <tr><td>#INV-0950</td><td>باص المدرسة — ترم أول</td><td>٤٬٥٠٠ ج.م</td><td>١٠ سبتمبر ٢٠٢٦</td><td><span class="badge badge--ok">مدفوعة</span></td><td><button class="btn btn--ghost btn--sm">إيصال</button></td></tr>
+              </tbody></table>
+          </div>
+        </div>
+        <p style="color:var(--muted);font-size:13px">السداد في الديمو غير مفعّل — زر «سداد» يوضح مكان بوابة الدفع في النسخة الكاملة.</p>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/dash.js"></script>
+<script>
+(function(){
+  var titles={home:'نظرة عامة',grades:'الدرجات والتقارير',attendance:'الحضور',fees:'المصروفات'};
+  function show(view){
+    if(!titles[view]) view='home';
+    document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.getAttribute('data-panel')!==view;});
+    document.querySelectorAll('.side a[data-view]').forEach(function(a){a.classList.toggle('is-active',a.getAttribute('data-view')===view);});
+    document.getElementById('view-title').textContent=titles[view];
+    document.body.classList.remove('side-open');
+  }
+  document.querySelectorAll('[data-view]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();var v=a.getAttribute('data-view');history.replaceState(null,'','#'+v);show(v);window.scrollTo(0,0);});
+  });
+  show((location.hash||'#home').slice(1));
+})();
+</script>
+</body>
+</html>

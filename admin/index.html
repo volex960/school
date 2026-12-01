@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة الإدارة (ديمو) | أكاديمية النيل الدولية</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#083a2f">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/dash.css">
+</head>
+<body>
+<div class="demo-bar">نسخة تجريبية للقالب — كل البيانات وهمية وتُحفظ في المتصفح فقط. <a href="../index.html">العودة لموقع المدرسة</a></div>
+
+<div class="app">
+  <aside class="side">
+    <a class="side__brand" href="../index.html">
+      <span class="side__mark">ن</span>
+      <span><b>أكاديمية النيل</b><small>لوحة الإدارة — ديمو</small></span>
+    </a>
+    <span class="side__label">الإدارة</span>
+    <a href="#overview" data-view="overview" class="is-active">نظرة عامة</a>
+    <a href="#students" data-view="students">الطلاب</a>
+    <a href="#attendance" data-view="attendance">الحضور والغياب</a>
+    <a href="#fees" data-view="fees">الرسوم والمدفوعات</a>
+    <span class="side__label">أخرى</span>
+    <a href="#overview">المعلمون</a>
+    <a href="#overview">الصفوف والجدول</a>
+    <a href="#overview">التقارير</a>
+    <a href="#overview">الإعدادات</a>
+    <div class="side__foot">
+      <a href="../demo/index.html" data-logout>تسجيل الخروج</a>
+    </div>
+  </aside>
+  <div class="side__backdrop"></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="burger-dash" type="button" aria-label="القائمة">☰</button>
+      <h1 id="view-title">نظرة عامة</h1>
+      <label class="search"><input type="search" placeholder="ابحث عن طالب أو فاتورة…" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></label>
+      <div class="topbar__user">
+        <span class="avatar" data-user-initial>ه</span>
+        <span><b data-user-name>—</b><small data-user-role>—</small></span>
+      </div>
+    </header>
+
+    <div class="content" data-shell="admin" style="visibility:hidden">
+
+      <section data-panel="overview">
+        <div class="page-title">
+          <div><h2>صباح الخير، <span data-user-name>—</span></h2><p>ملخص اليوم الدراسي — الثلاثاء ٢ ديسمبر ٢٠٢٦</p></div>
+          <div class="toolbar"><button class="btn btn--ghost btn--sm">تصدير تقرير</button><button class="btn btn--primary btn--sm" data-open-modal="modal-student">+ إضافة طالب</button></div>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><div class="kpi__top"><div><small>إجمالي الطلاب</small><b>١٬٢٤٠</b></div><span class="kpi__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="7" r="4"/><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/></svg></span></div><span class="trend trend--up">▲ ٤٨ هذا العام</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>الحضور اليوم</small><b>٩٤٪</b></div><span class="kpi__icon kpi__icon--ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m20 6-11 11-5-5"/></svg></span></div><span class="trend trend--up">▲ ٢٪ عن الأمس</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>رسوم محصّلة</small><b>٦١٢٬٠٠٠</b></div><span class="kpi__icon kpi__icon--gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20"/></svg></span></div><span class="trend trend--up">٨٦٪ من المستهدف</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>طلبات قبول جديدة</small><b>١٧</b></div><span class="kpi__icon kpi__icon--warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg></span></div><span class="trend trend--down">▼ ٣ تحتاج متابعة</span></div>
+        </div>
+
+        <div class="cols" style="margin-top:16px">
+          <div class="panel">
+            <div class="panel__head"><div><h3>الحضور خلال آخر ٧ أيام</h3><p>نسبة الحضور اليومية لكل المراحل</p></div></div>
+            <div class="panel__body">
+              <div class="chart" data-series="[91,94,88,96,93,90,94]" data-labels="[&quot;السبت&quot;,&quot;الأحد&quot;,&quot;الاثنين&quot;,&quot;الثلاثاء&quot;,&quot;الأربعاء&quot;,&quot;الخميس&quot;,&quot;الجمعة&quot;]"></div>
+              <div class="chart-legend"><span><i style="background:#0d5a4a"></i>نسبة الحضور ٪</span></div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><h3>آخر النشاطات</h3></div>
+            <div class="panel__body" style="padding:10px">
+              <div class="list">
+                <div class="list__item"><i>س</i><div><b>سداد دفعة</b><small>سلمى محمد — الصف الثاني</small></div><span class="when">١١:٢٠</span></div>
+                <div class="list__item"><i>ق</i><div><b>طلب قبول جديد</b><small>ولي أمر — الروضة</small></div><span class="when">١٠:٤٥</span></div>
+                <div class="list__item"><i>غ</i><div><b>غياب بدون إذن</b><small>٣ طلاب — الصف الخامس</small></div><span class="when">٠٩:٣٠</span></div>
+                <div class="list__item"><i>ن</i><div><b>نشر نتيجة اختبار</b><small>الرياضيات — الصف الثالث الإعدادي</small></div><span class="when">أمس</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:16px">
+          <div class="panel__head">
+            <div><h3>أحدث الطلاب المسجلين</h3><p>يظهر هنا آخر ٥ طلاب — الجدول الكامل في قسم الطلاب</p></div>
+            <a class="btn btn--ghost btn--sm" href="#students" data-view="students">عرض كل الطلاب</a>
+          </div>
+          <div class="table-scroll">
+            <table class="dt" data-table="recent">
+              <thead><tr><th>الطالب</th><th>الصف</th><th>ولي الأمر</th><th>الحالة</th><th>الحضور</th></tr></thead>
+              <tbody>
+                <tr data-status="active"><td><div class="cell-user"><span class="avatar">ي</span><div><b>يوسف أحمد</b><small>#2026-118</small></div></div></td><td>الثالث الابتدائي</td><td>أحمد سعيد</td><td><span class="badge badge--ok">مسجل</span></td><td>٩٦٪</td></tr>
+                <tr data-status="active"><td><div class="cell-user"><span class="avatar">م</span><div><b>ملك حسن</b><small>#2026-117</small></div></div></td><td>الروضة KG2</td><td>حسن علي</td><td><span class="badge badge--ok">مسجل</span></td><td>٩٢٪</td></tr>
+                <tr data-status="pending"><td><div class="cell-user"><span class="avatar">ع</span><div><b>عمر خالد</b><small>#2026-116</small></div></div></td><td>الأول الإعدادي</td><td>خالد منير</td><td><span class="badge badge--warn">قيد المراجعة</span></td><td>—</td></tr>
+                <tr data-status="active"><td><div class="cell-user"><span class="avatar">ن</span><div><b>نور الدين</b><small>#2026-115</small></div></div></td><td>الثاني الثانوي</td><td>سامي فتحي</td><td><span class="badge badge--ok">مسجل</span></td><td>٨٨٪</td></tr>
+                <tr data-status="wait"><td><div class="cell-user"><span class="avatar">ل</span><div><b>ليلى إبراهيم</b><small>#2026-114</small></div></div></td><td>الخامس الابتدائي</td><td>إبراهيم عادل</td><td><span class="badge badge--info">قائمة انتظار</span></td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="students" hidden>
+        <div class="page-title">
+          <div><h2>الطلاب</h2><p><span data-table-count="students">8</span> طالبًا مطابقًا للبحث</p></div>
+          <div class="toolbar">
+            <input type="search" placeholder="ابحث بالاسم أو الصف…" data-table-search="students" aria-label="بحث في الطلاب">
+            <select data-table-filter="students" aria-label="تصفية بالحالة">
+              <option value="">كل الحالات</option>
+              <option value="active">مسجل</option>
+              <option value="pending">قيد المراجعة</option>
+              <option value="wait">قائمة انتظار</option>
+            </select>
+            <button class="btn btn--primary btn--sm" data-open-modal="modal-student">+ إضافة طالب</button>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="table-scroll">
+            <table class="dt" data-table="students">
+              <thead><tr><th>الطالب</th><th>الصف</th><th>ولي الأمر</th><th>الحالة</th><th>الحضور</th><th>المصروفات</th><th></th></tr></thead>
+              <tbody>
+                <tr data-status="active"><td><div class="cell-user"><span class="avatar">س</span><div><b>سلمى محمد</b><small>#2026-101</small></div></div></td><td>الثاني الابتدائي</td><td>محمد فؤاد</td><td><span class="badge badge--ok">مسجل</span></td><td>٩٨٪</td><td><span class="badge badge--ok">مسدد</span></td><td><button class="btn btn--ghost btn--sm">تفاصيل</button></td></tr>
+                <tr data-status="active"><td><div class="cell-user"><span class="avatar">ي</span><div><b>يوسف أحمد</b><small>#2026-118</small></div></div></td><td>الثالث الابتدائي</td><td>أحمد سعيد</td><td><span class="badge badge--ok">مسجل</span></td><td>٩٦٪</td><td><span class="badge badge--warn">دفعة ٢</span></td><td><button class="btn btn--ghost btn--sm">تفاصيل</button></td></tr>
+                <tr data-status="active"><td><div class="cell-user"><span class="avatar">م</span><div><b>ملك حسن</b><small>#2026-117</small></div></div></td><td>الروضة KG2</td><td>حسن علي</td><td><span class="badge badge--ok">مسجل</span></td><td>٩٢٪</td><td><span class="badge badge--ok">مسدد</span></td><td><button class="btn btn--ghost btn--sm">تفاصيل</button></td></tr>
+                <tr data-status="pending"><td><div class="cell-user"><span class="avatar">ع</span><div><b>عمر خالد</b><small>#2026-116</small></div></div></td><td>الأول الإعدادي</td><td>خالد منير</td><td><span class="badge badge--warn">قيد المراجعة</span></td><td>—</td><td><span class="badge badge--err">لم يسدد</span></td><td><button class="btn btn--ghost btn--sm">تفاصيل</button></td></tr>
+                <tr data-status="active"><td><div class="cell-user"><span class="avatar">ن</span><div><b>نور الدين</b><small>#2026-115</small></div></div></td><td>الثاني الثانوي</td><td>سامي فتحي</td><td><span class="badge badge--ok">مسجل</span></td><td>٨٨٪</td><td><span class="badge badge--ok">مسدد</span></td><td><button class="btn btn--ghost btn--sm">تفاصيل</button></td></tr>
+                <tr data-status="wait"><td><div class="cell-user"><span class="avatar">ل</span><div><b>ليلى إبراهيم</b><small>#2026-114</small></div></div></td><td>الخامس الابتدائي</td><td>إبراهيم عادل</td><td><span class="badge badge--info">قائمة انتظار</span></td><td>—</td><td>—</td><td><button class="btn btn--ghost btn--sm">تفاصيل</button></td></tr>
+                <tr data-status="active"><td><div class="cell-user"><span class="avatar">ح</span><div><b>حسناء طارق</b><small>#2026-113</small></div></div></td><td>الثالث الثانوي</td><td>طارق لطفي</td><td><span class="badge badge--ok">مسجل</span></td><td>٩٥٪</td><td><span class="badge badge--ok">مسدد</span></td><td><button class="btn btn--ghost btn--sm">تفاصيل</button></td></tr>
+                <tr data-status="active"><td><div class="cell-user"><span class="avatar">أ</span><div><b>أمير وائل</b><small>#2026-112</small></div></div></td><td>الرابع الابتدائي</td><td>وائل سمير</td><td><span class="badge badge--ok">مسجل</span></td><td>٩١٪</td><td><span class="badge badge--warn">دفعة ٢</span></td><td><button class="btn btn--ghost btn--sm">تفاصيل</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="attendance" hidden>
+        <div class="page-title"><div><h2>الحضور والغياب</h2><p>الأسبوع الحالي — الأحد ٢٩ نوفمبر إلى الخميس ٣ ديسمبر</p></div>
+          <div class="toolbar"><select aria-label="اختيار الصف"><option>كل الصفوف</option><option>الثالث الابتدائي</option><option>الأول الإعدادي</option></select><button class="btn btn--ghost btn--sm">تصدير Excel</button></div></div>
+        <div class="cols">
+          <div class="panel">
+            <div class="panel__head"><h3>حضور الصف الثالث الابتدائي</h3><p>أخضر حاضر · أصفر متأخر · أحمر غائب</p></div>
+            <div class="panel__body">
+              <div class="list">
+                <div class="list__item" style="display:block"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><b>يوسف أحمد</b><small>٩٦٪ هذا الفصل</small></div>
+                  <div class="att"><span class="p">ح</span><span class="p">ح</span><span class="l">ت</span><span class="p">ح</span><span class="p">ح</span><span class="p">ح</span><span class="a">غ</span></div></div>
+                <div class="list__item" style="display:block"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><b>ملك حسن</b><small>٩٢٪ هذا الفصل</small></div>
+                  <div class="att"><span class="p">ح</span><span class="p">ح</span><span class="p">ح</span><span class="p">ح</span><span class="l">ت</span><span class="p">ح</span><span class="p">ح</span></div></div>
+                <div class="list__item" style="display:block"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><b>أمير وائل</b><small>٩١٪ هذا الفصل</small></div>
+                  <div class="att"><span class="p">ح</span><span class="a">غ</span><span class="p">ح</span><span class="p">ح</span><span class="p">ح</span><span class="l">ت</span><span class="p">ح</span></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><h3>ملخص الأسبوع</h3></div>
+            <div class="panel__body">
+              <div class="metric"><span>نسبة الحضور</span><b>٩٤٪</b></div><div class="progress"><i data-bar="94"></i></div>
+              <div class="metric" style="margin-top:16px"><span>تأخير</span><b>٣٪</b></div><div class="progress progress--gold"><i data-bar="3"></i></div>
+              <div class="metric" style="margin-top:16px"><span>غياب بإذن</span><b>٢٪</b></div><div class="progress progress--gold"><i data-bar="2"></i></div>
+              <div class="metric" style="margin-top:16px"><span>غياب بدون إذن</span><b>١٪</b></div><div class="progress"><i data-bar="1" style="background:#b3423a"></i></div>
+              <p style="color:var(--muted);font-size:13px;margin-top:20px">يتم إرسال إشعار تلقائي لولي الأمر عند الغياب الثاني في الشهر.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="fees" hidden>
+        <div class="page-title"><div><h2>الرسوم والمدفوعات</h2><p>العام الدراسي ٢٠٢٦ / ٢٠٢٧</p></div>
+          <div class="toolbar"><input type="search" placeholder="ابحث باسم الطالب…" data-table-search="fees" aria-label="بحث في الفواتير"><button class="btn btn--ghost btn--sm">تصدير</button></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="kpi__top"><div><small>المستهدف السنوي</small><b>٧١٢٬٠٠٠</b></div></div><span class="trend">ج.م</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>المحصّل</small><b>٦١٢٬٠٠٠</b></div></div><span class="trend trend--up">٨٦٪</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>متأخرات</small><b>١٠٠٬٠٠٠</b></div></div><span class="trend trend--down">١٤٪</span></div>
+          <div class="kpi"><div class="kpi__top"><div><small>فواتير متأخرة</small><b>٢٣</b></div></div><span class="trend">تحتاج متابعة</span></div>
+        </div>
+        <div class="panel" style="margin-top:16px">
+          <div class="table-scroll">
+            <table class="dt" data-table="fees">
+              <thead><tr><th>الفاتورة</th><th>الطالب</th><th>البيان</th><th>المبلغ</th><th>الاستحقاق</th><th>الحالة</th></tr></thead>
+              <tbody>
+                <tr><td>#INV-1042</td><td>سلمى محمد</td><td>الدفعة الثانية</td><td>١٧٬٠٠٠ ج.م</td><td>١ ديسمبر ٢٠٢٦</td><td><span class="badge badge--ok">مدفوعة</span></td></tr>
+                <tr><td>#INV-1041</td><td>يوسف أحمد</td><td>الدفعة الثانية</td><td>١٧٬٠٠٠ ج.م</td><td>١ ديسمبر ٢٠٢٦</td><td><span class="badge badge--warn">مستحقة</span></td></tr>
+                <tr><td>#INV-1040</td><td>عمر خالد</td><td>رسوم تسجيل</td><td>٦٬٠٠٠ ج.م</td><td>٢٨ نوفمبر ٢٠٢٦</td><td><span class="badge badge--err">متأخرة</span></td></tr>
+                <tr><td>#INV-1039</td><td>ملك حسن</td><td>باص المدرسة — ترم أول</td><td>٤٬٥٠٠ ج.م</td><td>٢٥ نوفمبر ٢٠٢٦</td><td><span class="badge badge--ok">مدفوعة</span></td></tr>
+                <tr><td>#INV-1038</td><td>نور الدين</td><td>الدفعة الثانية</td><td>٢٢٬٠٠٠ ج.م</td><td>٢٠ نوفمبر ٢٠٢٦</td><td><span class="badge badge--ok">مدفوعة</span></td></tr>
+                <tr><td>#INV-1037</td><td>أمير وائل</td><td>الدفعة الثانية</td><td>١٧٬٠٠٠ ج.م</td><td>١٥ نوفمبر ٢٠٢٦</td><td><span class="badge badge--warn">مستحقة</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-student" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal__backdrop"></div>
+  <div class="modal__box">
+    <h3 id="modal-title">إضافة طالب</h3>
+    <p class="sub">نموذج ديمو — يضيف صفًا في الجدول داخل المتصفح فقط.</p>
+    <form data-add-student>
+      <div class="field"><label for="sname">اسم الطالب</label><input id="sname" name="sname" type="text" required placeholder="الاسم بالكامل"></div>
+      <div class="form-row">
+        <div class="field"><label for="sgrade">الصف</label>
+          <select id="sgrade" name="sgrade"><option>الروضة KG1</option><option>الروضة KG2</option><option>الأول الابتدائي</option><option>الثالث الابتدائي</option><option>الأول الإعدادي</option><option>الأول الثانوي</option></select></div>
+        <div class="field"><label for="sphone">موبايل ولي الأمر</label><input id="sphone" name="sphone" type="tel" dir="ltr" placeholder="01xxxxxxxxx"></div>
+      </div>
+      <div class="modal__actions">
+        <button class="btn btn--primary" type="submit">إضافة</button>
+        <button class="btn btn--ghost" type="button" data-close-modal>إلغاء</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="../assets/js/dash.js"></script>
+<script>
+(function(){
+  var titles={overview:'نظرة عامة',students:'الطلاب',attendance:'الحضور والغياب',fees:'الرسوم والمدفوعات'};
+  function show(view){
+    if(!titles[view]) view='overview';
+    document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden = p.getAttribute('data-panel')!==view;});
+    document.querySelectorAll('.side a[data-view]').forEach(function(a){a.classList.toggle('is-active',a.getAttribute('data-view')===view);});
+    document.getElementById('view-title').textContent=titles[view];
+    document.body.classList.remove('side-open');
+  }
+  document.querySelectorAll('[data-view]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();var v=a.getAttribute('data-view');history.replaceState(null,'','#'+v);show(v);window.scrollTo(0,0);});
+  });
+  show((location.hash||'#overview').slice(1));
+})();
+</script>
+</body>
+</html>

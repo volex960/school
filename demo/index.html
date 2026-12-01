@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ديمو تفاعلي — أكاديمية النيل | قالب مدرسة من VIZORA</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#083a2f">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/dash.css">
+<style>
+  .hub{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .hub__side{background:linear-gradient(150deg,#083a2f,#0d5a4a 65%,#14705c);color:#eaf4f0;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+  .hub__side::after{content:"";position:absolute;inset-inline-end:-90px;bottom:-110px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(193,143,56,.34),transparent 70%)}
+  .hub__side h1{font-size:clamp(24px,2.8vw,36px);max-width:22ch}
+  .hub__side p{opacity:.86;margin-top:14px;max-width:46ch;font-size:15px}
+  .hub__side ul{display:grid;gap:10px;margin-top:24px;font-size:14.5px;opacity:.92}
+  .hub__side li{display:flex;gap:10px;align-items:flex-start}
+  .hub__side li b{color:#f6e9d2}
+  .hub__main{padding:clamp(24px,4vw,56px);display:grid;gap:16px;align-content:center;background:var(--bg)}
+  .hub__card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;gap:18px;align-items:center;transition:.2s}
+  .hub__card:hover{box-shadow:0 18px 40px -30px rgba(15,31,27,.5);transform:translateY(-2px)}
+  .hub__card .ic{width:52px;height:52px;border-radius:14px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;flex:none;font-weight:800;font-size:20px}
+  .hub__card h3{font-size:17px}
+  .hub__card p{color:var(--muted);font-size:13.5px;margin:4px 0 0}
+  .hub__card .btn{margin-inline-start:auto}
+  .creds{font-family:ui-monospace,monospace;direction:ltr;background:var(--bg);border-radius:8px;padding:3px 8px;font-size:12.5px;display:inline-block;margin-top:8px;color:#38473f}
+  .hub__back{font-size:13.5px;color:var(--muted);text-align:center;margin-top:8px}
+  @media (max-width:900px){.hub{grid-template-columns:1fr}.hub__side{min-height:auto}}
+</style>
+</head>
+<body>
+<div class="hub">
+  <div class="hub__side">
+    <div>
+      <span class="auth__badge">ديمو تفاعلي · بيانات وهمية</span>
+      <h1>قالب مدرسة أكاديمية النيل</h1>
+      <p>جرّب القالب كما يراه المدير وولي الأمر: لوحة إدارة كاملة، وبوابة أسرة، وبيانات جاهزة للتصفح.</p>
+      <ul>
+        <li><span>✓</span><span><b>لوحة الإدارة:</b> طلاب، حضور، رسوم، إضافة طالب، بحث وتصفية.</span></li>
+        <li><span>✓</span><span><b>بوابة ولي الأمر:</b> درجات، حضور، مصروفات ورسائل المدرسة.</span></li>
+        <li><span>✓</span><span>دخول فوري بدون تسجيل — بيانات الديمو ظاهرة في البطاقات.</span></li>
+      </ul>
+    </div>
+    <p style="font-size:13px;opacity:.75;margin-top:32px">VIZORA · قالب موقع مدرسة — نسخة الديمو</p>
+  </div>
+
+  <div class="hub__main">
+    <div class="hub__card">
+      <span class="ic">إ</span>
+      <div>
+        <h3>لوحة الإدارة</h3>
+        <p>نظرة عامة على الأرقام، الطلاب، الحضور، والرسوم.</p>
+        <span class="creds">admin@demo.com / demo1234</span>
+      </div>
+      <button class="btn btn--primary" data-enter="admin">دخول</button>
+    </div>
+    <div class="hub__card">
+      <span class="ic">و</span>
+      <div>
+        <h3>بوابة ولي الأمر</h3>
+        <p>حساب ولي أمر لطالب افتراضي في الصف الثالث الابتدائي.</p>
+        <span class="creds">parent@demo.com / demo1234</span>
+      </div>
+      <button class="btn btn--primary" data-enter="parent">دخول</button>
+    </div>
+    <div class="hub__card">
+      <span class="ic">م</span>
+      <div>
+        <h3>موقع المدرسة</h3>
+        <p>الصفحة الرئيسية للقالب: المراحل، الأخبار، التسجيل والتواصل.</p>
+      </div>
+      <a class="btn btn--ghost" href="../index.html">معاينة</a>
+    </div>
+    <p class="hub__back">بيانات الدخول ثابتة في نسخة الديمو فقط، وتُحفظ الجلسة في هذا المتصفح.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var users = {
+    admin:  {email:'admin@demo.com',  name:'د. هالة منصور',  role:'مديرة أكاديمية', kind:'admin'},
+    parent: {email:'parent@demo.com', name:'منى عبد الرحمن', role:'ولية أمر — الصف الثالث الابتدائي', kind:'parent'}
+  };
+  document.querySelectorAll('[data-enter]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var u = users[btn.getAttribute('data-enter')];
+      u.at = Date.now();
+      sessionStorage.setItem('nile-demo-session', JSON.stringify(u));
+      window.location.href = (u.kind === 'admin' ? '../admin/' : '../portal/');
+    });
+  });
+})();
+</script>
+</body>
+</html>
